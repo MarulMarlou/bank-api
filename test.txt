@@ -1,0 +1,12 @@
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJiZjI5MTIwZS0xYmQ2LTQ5ODctYmFiMi04MDkyZTlhOTUwOTQiLCJleHAiOjE3NTU1Mjk3NDYsImlhdCI6MTc1NTQ0MzM0Nn0.IhWGRZLkjPEI2Y1xVtLPnykZ2ISNEq20q4G8LrTX8pM"
+}
+
+
+{
+    "id": "d1dd55a7-3391-465a-9446-63fc4e91aa94",
+    "user_id": "bf29120e-1bd6-4987-bab2-8092e9a95094",
+    "balance": 0,
+    "currency": "RUB",
+    "created_at": "0001-01-01T00:00:00Z"
+}

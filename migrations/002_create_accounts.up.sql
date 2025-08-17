@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS accounts (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    balance NUMERIC(18,2) NOT NULL DEFAULT 0,
+    currency CHAR(3) NOT NULL DEFAULT 'RUB',
+    created_at TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT now()
+    );

@@ -1,0 +1,22 @@
+echo "# Binaries
+*.exe
+bank-api
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PGP keys (security)
+*.key
+public.key
+private.key
+
+# Logs
+*.log" > .gitignore
